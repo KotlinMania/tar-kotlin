@@ -5,12 +5,12 @@ Based on AST analysis, here are the concrete next steps.
 ## Summary
 
 - **Files Present:** 7/8 (87.5%)
-- **Function parity:** 259/293 matched (target 316) — 88.4%
-- **Class/type parity:** 26/30 matched (target 51) — 86.7%
-- **Combined symbol parity:** 285/323 matched (target 367) — 88.2%
-- **Average inline-code cosine:** 0.14 (function body across 7 matched files)
+- **Function parity:** 259/293 matched (target 298) — 88.4%
+- **Class/type parity:** 26/30 matched (target 48) — 86.7%
+- **Combined symbol parity:** 285/323 matched (target 346) — 88.2%
+- **Average inline-code cosine:** 0.17 (function body across 7 matched files)
 - **Average documentation cosine:** 0.75 (doc text across 7 matched files)
-- **Cheat-zeroed Files:** 1
+- **Cheat-zeroed Files:** 0
 - **Critical Issues:** 7 files with <0.60 function similarity
 - **Needs Review:** 0 files with 0.60-0.84 function similarity
 - **Excellent:** 0 files with >=0.85 function similarity
@@ -31,7 +31,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 1. entry_type
 
-- **Target:** `tar.EntryType`
+- **Target:** `EntryType`
 - **Similarity:** 0.20
 - **Dependents:** 2
 - **Priority Score:** 2002408.0
@@ -42,7 +42,7 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 2. header
 
-- **Target:** `tar.Header`
+- **Target:** `Header`
 - **Similarity:** 0.10
 - **Dependents:** 0
 - **Priority Score:** 274909.0
@@ -53,19 +53,19 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 3. entry
 
-- **Target:** `tar.Entry [ZERO]`
-- **Similarity:** 0.00
+- **Target:** `Entry`
+- **Similarity:** 0.20
 - **Dependents:** 0
-- **Priority Score:** 65110.0
-- **Functions:** 41/47 matched (target 57)
+- **Priority Score:** 65108.0
+- **Functions:** 41/47 matched (target 48)
 - **Missing functions:** `symlink`, `symlink`, `_set_ownerships`, `_set_perms`, `_set_perms`, `set_xattrs`
-- **Types:** 4/4 matched (target 9)
+- **Types:** 4/4 matched (target 8)
 - **Missing types:** _none_
 - **Lint issues:** 17
 
 ### 4. builder
 
-- **Target:** `tar.Builder`
+- **Target:** `Builder`
 - **Similarity:** 0.24
 - **Dependents:** 0
 - **Priority Score:** 25107.6
@@ -77,18 +77,18 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 5. error
 
-- **Target:** `tar.Error`
+- **Target:** `Error`
 - **Similarity:** 0.07
 - **Dependents:** 0
 - **Priority Score:** 20609.3
-- **Functions:** 3/5 matched (target 11)
+- **Functions:** 3/5 matched (target 6)
 - **Missing functions:** `fmt`, `from`
-- **Types:** 1/1 matched (target 2)
+- **Types:** 1/1 matched
 - **Missing types:** _none_
 
 ### 6. archive
 
-- **Target:** `tar.Archive`
+- **Target:** `Archive`
 - **Similarity:** 0.28
 - **Dependents:** 0
 - **Priority Score:** 13007.2
@@ -99,13 +99,13 @@ Every matched file is listed below with function and type symbol parity.
 
 ### 7. pax
 
-- **Target:** `tar.Pax`
+- **Target:** `Pax`
 - **Similarity:** 0.07
 - **Dependents:** 0
 - **Priority Score:** 11209.3
-- **Functions:** 9/9 matched (target 17)
+- **Functions:** 9/9 matched (target 13)
 - **Missing functions:** _none_
-- **Types:** 2/3 matched (target 4)
+- **Types:** 2/3 matched
 - **Missing types:** `Item`
 
 ## Success Criteria
